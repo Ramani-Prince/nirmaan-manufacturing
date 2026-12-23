@@ -23,12 +23,6 @@ export default function App() {
       subtitle: 'Precision-bent for pipe & solar rail clamping',
     },
     {
-      src: '/c-bolt.jpg',
-      alt: 'C-Bolts',
-      title: 'C-Bolts & Clamps',
-      subtitle: 'Heavy-duty fasteners for solar mounting structures',
-    },
-    {
       src: '/j-bolt.jpg',
       alt: 'J-Bolts',
       title: 'J-Bolts',
@@ -39,6 +33,18 @@ export default function App() {
       alt: 'Solar Fitting Components',
       title: 'Solar Fitting Hardware',
       subtitle: 'Custom power-pressed brackets & plates',
+    },
+    {
+      src: '/solar-parts2.jpg',
+      alt: 'Solar Fitting Components',
+      title: 'Solar Fitting Hardware',
+      subtitle: 'Custom power-pressed brackets & plates',
+    },
+    {
+      src: '/powerpress.jpg',
+      alt: 'C-Bolts',
+      title: 'C-Bolts & Clamps',
+      subtitle: 'Heavy-duty Power press machine',
     },
   ];
 

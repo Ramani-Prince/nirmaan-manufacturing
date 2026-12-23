@@ -43,7 +43,7 @@ export default function App() {
     {
       src: '/powerpress.jpg',
       alt: 'C-Bolts',
-      title: 'C-Bolts & Clamps',
+      title: 'Power Press',
       subtitle: 'Heavy-duty Power press machine',
     },
   ];

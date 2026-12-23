@@ -69,27 +69,31 @@ export default function App() {
   const products = [
     {
       name: 'U-Bolts',
+      image: '/u-bolt.jpg',
       description:
         'Precision-bent U-bolts engineered for clamping pipes, tubes, and structural solar mounting rails securely.',
       specs: 'Available in MS, GI, and Stainless Steel finishes',
     },
     {
       name: 'J-Bolts',
+      image: '/j-bolt.jpg',
       description:
         'High-tensile hook bolts designed for anchoring solar structures into concrete foundations and roofing purlins.',
       specs: 'Custom thread lengths and bend angles available',
     },
     {
-      name: 'C-Bolts & Clamps',
+      name: 'Rectangular Clamp Plate',
+      image: '/solar-parts.jpg',
       description:
-        'Durable C-shaped fasteners and structural clamps built to withstand outdoor weather and wind loads.',
-      specs: 'Corrosion-resistant coatings for long outdoor life',
+        'Precision-punched flat rectangular plates designed to pair with U-bolts and fasteners for even load distribution on solar mounting structures.',
+      specs: 'Available in custom thicknesses and hole spacing',
     },
     {
-      name: 'Solar Fitting Hardware',
+      name: 'Rounded Clamp Strap',
+      image: '/solar-parts2.jpg',
       description:
-        'Custom stamped brackets, washers, base plates, and sheet-metal components for solar panel installations.',
-      specs: 'Manufactured to exact dimensional tolerances',
+        'Smooth-edged, two-hole clamping plates stamped for securing pipes, rails, and structural frames with reduced edge wear.',
+      specs: 'Clean power-pressed finish in MS, GI, and SS',
     },
   ];
 
@@ -244,8 +248,8 @@ export default function App() {
                     onClick={() => setCurrentSlide(index)}
                     aria-label={`Go to slide ${index + 1}`}
                     className={`h-2 rounded-full transition-all ${currentSlide === index
-                        ? 'w-5 sm:w-6 bg-teal-400'
-                        : 'w-2 bg-white/60 hover:bg-white'
+                      ? 'w-5 sm:w-6 bg-teal-400'
+                      : 'w-2 bg-white/60 hover:bg-white'
                       }`}
                   />
                 ))}
@@ -290,8 +294,12 @@ export default function App() {
               className="bg-white p-5 sm:p-6 rounded-xl border border-stone-200/90 shadow-sm hover:border-teal-300 transition flex flex-col justify-between"
             >
               <div>
-                <div className="w-10 h-10 bg-teal-50 text-teal-700 rounded-lg flex items-center justify-center mb-4 border border-teal-100">
-                  <Wrench className="h-5 w-5" />
+                <div className="w-full h-40 mb-4 overflow-hidden rounded-lg border border-stone-200 bg-stone-50">
+                  <img
+                    src={item.image}
+                    alt={item.name}
+                    className="w-full h-full object-cover hover:scale-105 transition duration-300"
+                  />
                 </div>
                 <h3 className="text-lg font-semibold text-zinc-900 mb-2">{item.name}</h3>
                 <p className="text-zinc-600 text-sm leading-relaxed mb-5">{item.description}</p>
@@ -302,6 +310,7 @@ export default function App() {
             </div>
           ))}
         </div>
+
       </section>
 
       {/* Full-Width Manufacturing / Power Press Section */}
@@ -384,7 +393,7 @@ export default function App() {
 
           <div className="space-y-3 text-sm text-zinc-700">
             <h3 className="font-semibold text-zinc-900 text-base mb-2">Contact Information</h3>
-           <a
+            <a
               href="https://maps.app.goo.gl/U2gkWMKQqeBCr13G7?g_st=iw"
               target="_blank"
               rel="noopener noreferrer"
